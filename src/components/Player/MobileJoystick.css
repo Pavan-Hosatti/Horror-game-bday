@@ -1,0 +1,25 @@
+.mobile-joystick {
+  position: fixed;
+  bottom: 2rem;
+  left: 1.5rem;
+  width: 8rem;
+  height: 8rem;
+  border-radius: 50%;
+  background: rgba(255, 248, 236, 0.15);
+  border: 1px solid rgba(255, 239, 213, 0.3);
+  z-index: 100;
+  touch-action: none;
+}
+
+.mobile-joystick__stick {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: 50%;
+  background: rgba(241, 185, 110, 0.5);
+  border: 2px solid rgba(241, 185, 110, 0.8);
+  transform: translate(-50%, -50%);
+  transition: all 60ms ease-out;
+}

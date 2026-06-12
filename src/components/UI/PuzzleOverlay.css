@@ -1,0 +1,128 @@
+.puzzle-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 500;
+  backdrop-filter: blur(8px);
+  pointer-events: auto !important;
+  cursor: pointer;
+}
+
+.puzzle-modal {
+  background: #1a1a1a;
+  border: 2px solid #ffda79;
+  border-radius: 12px;
+  padding: 3rem;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 0 40px rgba(255, 218, 121, 0.2);
+  pointer-events: auto !important;
+  cursor: default;
+}
+
+.puzzle-close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 218, 121, 0.5);
+  color: #ffda79;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  pointer-events: auto !important;
+}
+
+.puzzle-close-btn:hover {
+  color: #fff;
+  background: rgba(255, 218, 121, 0.3);
+  transform: scale(1.1);
+}
+
+.puzzle-title {
+  color: #ffda79;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.puzzle-question {
+  color: #fff;
+  font-size: 1.2rem;
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+.puzzle-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.puzzle-input {
+  background: #333;
+  border: 1px solid #555;
+  color: white;
+  padding: 1rem;
+  font-size: 1.2rem;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.puzzle-input:focus {
+  border-color: #ffda79;
+}
+
+.puzzle-submit-btn {
+  background: #ffda79;
+  color: #000;
+  border: none;
+  padding: 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  pointer-events: auto !important;
+  position: relative;
+  z-index: 9999;
+}
+
+.puzzle-submit-btn:hover {
+  background: #fff;
+  transform: translateY(-2px);
+}
+
+.puzzle-submit-btn:active {
+  transform: translateY(0);
+  background: #ffc700;
+}
+
+.puzzle-error {
+  color: #ff6b6b;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.error-shake {
+  animation: shake 0.4s cubic-bezier(.36,.07,.19,.97) both;
+}
+
+@keyframes shake {
+  10%, 90% { transform: translate3d(-1px, 0, 0); }
+  20%, 80% { transform: translate3d(2px, 0, 0); }
+  30%, 50%, 70% { transform: translate3d(-4px, 0, 0); }
+  40%, 60% { transform: translate3d(4px, 0, 0); }
+}

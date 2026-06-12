@@ -1,0 +1,68 @@
+.audio-manager {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.audio-prompt {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(9, 6, 4, 0.95);
+  border: 2px solid rgba(241, 185, 110, 0.4);
+  border-radius: 12px;
+  padding: 40px 50px;
+  max-width: 400px;
+  text-align: center;
+  z-index: 1000;
+  pointer-events: all;
+  backdrop-filter: blur(10px);
+}
+
+.audio-prompt p {
+  color: #f7ebd7;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.audio-btn {
+  display: block;
+  width: 100%;
+  padding: 12px 24px;
+  margin: 10px 0;
+  background: rgba(241, 185, 110, 0.1);
+  border: 2px solid #f1b96e;
+  color: #f1b96e;
+  border-radius: 6px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.audio-btn:hover {
+  background: rgba(241, 185, 110, 0.2);
+  box-shadow: 0 4px 12px rgba(241, 185, 110, 0.3);
+  transform: translateY(-2px);
+}
+
+.audio-btn.skip {
+  border-color: rgba(241, 185, 110, 0.5);
+  color: rgba(241, 185, 110, 0.7);
+}
+
+.audio-btn.skip:hover {
+  border-color: #f1b96e;
+  color: #f1b96e;
+  background: rgba(241, 185, 110, 0.1);
+}

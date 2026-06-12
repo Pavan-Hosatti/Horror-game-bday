@@ -1,0 +1,43 @@
+.narrative {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  text-align: center;
+}
+
+.narrative p {
+  margin: 0;
+  padding: 0 1rem;
+  max-width: 42rem;
+  color: #fff7eb;
+}
+
+.narrative--title p,
+.narrative--letter p {
+  font-family: var(--heading);
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.02;
+}
+
+.narrative--caption p,
+.narrative--whisper p {
+  font-family: var(--heading);
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  line-height: 1.6;
+}
+
+.narrative--whisper {
+  opacity: 0.84;
+}
+
+.narrative--top {
+  align-items: start;
+  padding-top: 4rem;
+}
+
+.narrative--bottom {
+  align-items: end;
+  padding-bottom: 2rem;
+}

@@ -1,0 +1,98 @@
+/* ── Experience Canvas ── */
+.experience-canvas-wrapper {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  touch-action: none;
+}
+
+.experience-canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Click-to-start overlay */
+.canvas-click-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  pointer-events: all;
+  cursor: pointer;
+  background: radial-gradient(ellipse 60% 40% at 50% 50%, rgba(0, 0, 0, 0.3), transparent 80%);
+  transition: opacity 0.4s ease;
+}
+
+.canvas-click-overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.canvas-click-pulse {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(241, 185, 110, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  animation: click-pulse 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.canvas-click-pulse::before,
+.canvas-click-pulse::after {
+  content: '';
+  position: absolute;
+  inset: -12px;
+  border-radius: 50%;
+  border: 1px solid rgba(241, 185, 110, 0.22);
+  animation: ring-expand 2.4s ease-out infinite;
+}
+
+.canvas-click-pulse::after {
+  animation-delay: 0.8s;
+}
+
+.canvas-click-icon {
+  font-size: 1.4rem;
+  color: #f1b96e;
+}
+
+.canvas-click-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: rgba(241, 185, 110, 0.7);
+}
+
+@keyframes click-pulse {
+
+  0%,
+  100% {
+    border-color: rgba(241, 185, 110, 0.4);
+  }
+
+  50% {
+    border-color: rgba(241, 185, 110, 0.9);
+  }
+}
+
+@keyframes ring-expand {
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
+  }
+
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}

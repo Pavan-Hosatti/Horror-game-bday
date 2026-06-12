@@ -1,0 +1,84 @@
+/* ── Scene Navigator ── */
+.scene-navigator {
+  position: fixed;
+  bottom: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 120;
+}
+
+.scene-buttons {
+  display: flex;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 224, 177, 0.12);
+  background: rgba(10, 6, 4, 0.82);
+  backdrop-filter: blur(20px) saturate(1.6);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 220, 170, 0.06);
+}
+
+.scene-btn {
+  position: relative;
+  padding: 0.6rem 1.1rem;
+  border: 1px solid transparent;
+  background: transparent;
+  color: rgba(255, 224, 177, 0.5);
+  border-radius: 12px;
+  cursor: pointer;
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition: color 0.25s, background 0.25s, border-color 0.25s, transform 0.2s;
+}
+
+.scene-btn:hover {
+  color: rgba(255, 224, 177, 0.85);
+  background: rgba(241, 185, 110, 0.08);
+  border-color: rgba(241, 185, 110, 0.18);
+  transform: translateY(-1px);
+}
+
+.scene-btn.active {
+  color: #f1b96e;
+  background: rgba(241, 185, 110, 0.14);
+  border-color: rgba(241, 185, 110, 0.35);
+  box-shadow: 0 0 20px rgba(241, 185, 110, 0.15), inset 0 1px 0 rgba(255, 230, 180, 0.12);
+}
+
+/* Active dot indicator */
+.scene-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #f1b96e;
+  box-shadow: 0 0 8px rgba(241, 185, 110, 0.9);
+}
+
+@media (max-width: 768px) {
+  .scene-navigator {
+    bottom: 1rem;
+    left: 1rem;
+    right: 1rem;
+    transform: none;
+  }
+
+  .scene-buttons {
+    justify-content: stretch;
+    width: 100%;
+  }
+
+  .scene-btn {
+    flex: 1;
+    text-align: center;
+    padding: 0.65rem 0.4rem;
+    font-size: 0.65rem;
+  }
+}
