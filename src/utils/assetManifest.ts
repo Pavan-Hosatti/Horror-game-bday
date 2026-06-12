@@ -108,6 +108,13 @@ const files: Array<{
     label: 'Sisters forever',
     caption: 'BONUS memory - A special sisterly moment.',
   },
+  {
+    filename: 'appa amma -cute.jpeg',
+    kind: 'image',
+    scene: 'gift',
+    label: 'Cute couple',
+    caption: 'BONUS memory - A beautiful moment together.',
+  },
 ]
 
 const buildUrl = (filename: string) => `/media/${filename.endsWith('.mp4') ? 'videos' : 'photos'}/${encodeURIComponent(filename)}`

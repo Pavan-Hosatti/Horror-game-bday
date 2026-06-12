@@ -64,7 +64,7 @@ export function WorldMap() {
           }
         }, 1500) // Small delay to show the celebration message
       }
-      else if (nextIndex >= 11) setStoryText("💝 BONUS memories unlocked! You found them all!")
+      else if (nextIndex >= 11) setStoryText("💝 BONUS memories unlocked! Keep exploring to find them all!")
     },
     [unlockAsset, currentMemoryIndex, setStoryText, setSpeechPromptActive],
   )
@@ -410,10 +410,10 @@ export function WorldMap() {
       {/* 3. GHOST - Near wardrobe/cupboard */}
       <BedroomJumpscare position={[8.5, 1.5, -3]} radius={2.2} scareType="ghost" />
 
-      {/* ── MEMORY TRIGGERS — Show next 5 uncollected memories ── */}
-      {Array.from({ length: Math.min(5, Math.max(0, 11 - currentMemoryIndex)) }).map((_, offset) => {
+      {/* ── MEMORY TRIGGERS — Show ALL uncollected memories ── */}
+      {Array.from({ length: Math.max(0, 12 - currentMemoryIndex) }).map((_, offset) => {
         const idx = currentMemoryIndex + offset
-        if (idx >= 11 || !allAssets[idx] || !memoryLocations[idx]) return null
+        if (idx >= 12 || !allAssets[idx] || !memoryLocations[idx]) return null
         const pos = memoryLocations[idx]
         const isNext = offset === 0
 

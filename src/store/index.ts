@@ -29,7 +29,7 @@ export const useExperienceStore = create<ExperienceState>((set) => ({
   discoveredAssets: [],
   activeAsset: null,
   audioEnabled: false,
-  totalMemories: 11, // 10 main + 1 bonus (removed 1)
+  totalMemories: 12, // 10 main + 2 bonus
   currentMemoryIndex: 0,
   storyText: null,
   gameStarted: false,
